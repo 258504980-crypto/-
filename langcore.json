@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "name": "Gemini Live2D Character Package",
+  "description": "Starlit Heterochromia Catgirl Maid (37 native RGBA parts) for LangCore Live2D Studio",
+  "characters": [
+    {
+      "id": "gemini",
+      "pack": "characters/gemini/pack.json"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "gemini",
+  "creator": {
+    "name": "User Custom (NB3 Studio)"
+  },
+  "order": 100,
+  "accent": "#9B7CF6",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.12,
+      "offsetY": 6
+    }
+  },
+  "license": "User-provided artwork (personal / non-commercial)",
+  "i18n": {
+    "zh-CN": {
+      "name": "Gemini",
+      "studioTitle": "Gemini Live2D Studio",
+      "tagline": "星辉异瞳猫耳女仆 · 37 件",
+      "featureHint": "粉金异瞳与星辉贝雷帽：猫耳、长发与猫尾随动作摆动，支持眨眼、AIUEO 口型与星星眼",
+      "keywords": "Gemini gemini 异瞳 猫耳 女仆 星辉 switch character"
+    },
+    "zh-TW": {
+      "name": "Gemini",
+      "studioTitle": "Gemini Live2D Studio",
+      "tagline": "星輝異瞳貓耳女僕 · 37 件",
+      "featureHint": "粉金異瞳與星輝貝雷帽：貓耳、長髮與貓尾隨動作擺動，支援眨眼、AIUEO 口型與星星眼",
+      "keywords": "Gemini gemini 異瞳 貓耳 女僕 星輝 switch character"
+    },
+    "en": {
+      "name": "Gemini",
+      "studioTitle": "Gemini Live2D Studio",
+      "tagline": "Starlit Catgirl Maid · 37 Parts",
+      "featureHint": "Pink & gold heterochromia with star beret: cat ears, wavy hair, and tail sway with blinking, AIUEO lip sync, and starry eyes",
+      "keywords": "Gemini gemini heterochromia catgirl maid star beret switch character"
+    },
+    "ja": {
+      "name": "Gemini",
+      "studioTitle": "Gemini Live2D Studio",
+      "tagline": "星輝オッドアイ猫耳メイド · 37パーツ",
+      "featureHint": "ピンクと金のオッドアイ＆星ベレー帽：猫耳・ロングヘア・尻尾が揺れ、まばたき・AIUEO口パク・星目に対応",
+      "keywords": "Gemini gemini オッドアイ 猫耳 メイド switch character"
+    },
+    "ko": {
+      "name": "Gemini",
+      "studioTitle": "Gemini Live2D Studio",
+      "tagline": "별빛 오드아이 고양이귀 메이드 · 37파츠",
+      "featureHint": "핑크·골드 오드아이와 별 베레모: 고양이귀, 긴 머리카락, 꼬리가 흔들리며 눈 깜빡임·AIUEO 립싱크·별눈을 지원합니다",
+      "keywords": "Gemini gemini 오드아이 고양이귀 메이드 switch character"
+    }
+  }
+}
